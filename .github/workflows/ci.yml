@@ -3,7 +3,9 @@ name: CI
 on:
   pull_request:
   push:
-    branches: [main]
+    # The feature branch is listed so CI can run before a pull request exists.
+    # Opening the PR still runs these jobs via pull_request.
+    branches: [main, cursor/render-free-demo-1c86]
 
 jobs:
   lint:
